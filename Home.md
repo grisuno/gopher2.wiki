@@ -9,7 +9,7 @@
 
 The codebase centres on [`server.py`](https://github.com/grisuno/gopher2/blob/b79b10a184c0371856df05d62e45e999fb330af5/server.py), [`image_renderer.py`](https://github.com/grisuno/gopher2/blob/b79b10a184c0371856df05d62e45e999fb330af5/image_renderer.py), [`client.py`](https://github.com/grisuno/gopher2/blob/b79b10a184c0371856df05d62e45e999fb330af5/client.py). Architecturally it is 3 layers, dominant utility (3 files) across 2 import-based communities. Recorded risk surface: 0 security findings and 0 dependency cycles.
 
-Communities are self-contained in the resolved import graph; no cross-boundary bridges were recorded.
+Surprising tissue lives between root, orphans: 0 extracted cross-community imports and 1 inferred bridges. Follow `connections.json` sorted by strength before refactoring.
 
 Open work clusters around documentation (100% file coverage), 0 security findings, 0 taint paths, and 5 suggested exploration questions in `queries.md`.
 
@@ -24,7 +24,7 @@ Open work clusters around documentation (100% file coverage), 0 security finding
 | Communities | 2 |
 | Doc coverage | 100% (6/6 files) |
 | Security findings | 0 |
-| Estimated read cost | ~1598 tokens (chars/4, offline so $0) |
+| Estimated read cost | ~1628 tokens (chars/4, offline so $0) |
 
 ## Reading Order
 
@@ -34,7 +34,7 @@ Open work clusters around documentation (100% file coverage), 0 security finding
 
 ```
 grep -rn '<keyword>' index.md community_*.md
-readmenator query "<question>" --target readmenator_gopher2_1mww3v1t
+readmenator query "<question>" --target push_gopher2_20261007_212737
 ```
 
 ## Concept Wiki
@@ -54,7 +54,7 @@ readmenator query "<question>" --target readmenator_gopher2_1mww3v1t
 
 ## Strongest Connections
 
-- No cross-community connections recorded.
+- 0 -> 1: shares_context (strength 0.5, INFERRED)
 
 ## Navigation Tips
 

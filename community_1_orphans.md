@@ -25,7 +25,7 @@ This community groups 2 file(s) rooted at `root` with dominant language py (cohe
 
 ## Connections
 
-- No cross-community bridges recorded. This community is self-contained.
+- [INFERRED] shares_context community 0 <-> 1 (strength 0.5): Inferred shared context (language py) with no import path between community 0 (root) and community 1 (orphans).
 
 ## Risks
 
