@@ -3,7 +3,9 @@ Agent-ARCHITECTURE.md
 Agent-CONCEPTS.md
 Agent-GOTCHAS.md
 Agent-INDEX.md
+Agent-KB_misc.md
 Agent-KB_root.md
+Agent-MEMORY.md
 Agent-SECURITY.md
 Agent-SYMBOLS.md
 Home.md
@@ -16,7 +18,8 @@ Recipe-fix-security.md
 Recipe-reduce-complexity.md
 _Footer.md
 _Sidebar.md
-community_0_root.md
-community_1_orphans.md
+community_0_root_tui.md
+community_1_root_server.md
+community_2_orphans.md
 concepts.md
 queries.md

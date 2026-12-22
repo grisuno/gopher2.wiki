@@ -5,8 +5,9 @@
 
 **Wiki**
 
-- [community_0_root](community_0_root)
-- [community_1_orphans](community_1_orphans)
+- [community_0_root_tui](community_0_root_tui)
+- [community_1_root_server](community_1_root_server)
+- [community_2_orphans](community_2_orphans)
 - [concepts](concepts)
 - [queries](queries)
 - [REPORT](REPORT)
@@ -18,7 +19,9 @@
 - [CONCEPTS](Agent-CONCEPTS)
 - [GOTCHAS](Agent-GOTCHAS)
 - [INDEX](Agent-INDEX)
+- [KB_misc](Agent-KB_misc)
 - [KB_root](Agent-KB_root)
+- [MEMORY](Agent-MEMORY)
 - [SECURITY](Agent-SECURITY)
 - [SYMBOLS](Agent-SYMBOLS)
 

@@ -1,16 +1,15 @@
 # orphans
 
-*Community 1 | 2 files | cohesion 0.00*
+*Community 2 | 1 files | cohesion 0.00*
 
 ## Definition
 
-This community groups 2 file(s) rooted at `root` with dominant language py (cohesion 0.00). Central symbols: `error`, `log`. Core file: [`install.sh`](https://github.com/grisuno/gopher2/blob/b79b10a184c0371856df05d62e45e999fb330af5/install.sh) (2 symbols). Documented purpose: Autor: Gris Iscomeback Correo electrónico: grisiscomeback[at]gmail[dot]com Fecha de creación: xx/xx/xxxx Licencia: GPL v3  Descripción:.
+This community groups 1 file(s) rooted at `root` with dominant language sh (cohesion 0.00). Central symbols: `error`, `log`. Core file: [`install.sh`](https://github.com/grisuno/gopher2/blob/b79b10a184c0371856df05d62e45e999fb330af5/install.sh) (2 symbols). Documented purpose: Installer for Gopher 2.0 (server and client).
 
 ## Files
 
 | File | Language | Layer | Symbols | Doc |
 |------|----------|-------|---------|-----|
-| [`app.py`](https://github.com/grisuno/gopher2/blob/b79b10a184c0371856df05d62e45e999fb330af5/app.py) | py | utility | 0 | yes |
 | [`install.sh`](https://github.com/grisuno/gopher2/blob/b79b10a184c0371856df05d62e45e999fb330af5/install.sh) | sh | utility | 2 | yes |
 
 ## Key Symbols
@@ -25,7 +24,7 @@ This community groups 2 file(s) rooted at `root` with dominant language py (cohe
 
 ## Connections
 
-- [INFERRED] shares_context community 0 <-> 1 (strength 0.5): Inferred shared context (language py) with no import path between community 0 (root) and community 1 (orphans).
+- [INFERRED] shares_context community 0 <-> 2 (strength 0.5): Inferred shared context (layer utility) with no import path between community 0 (root: tui) and community 2 (orphans).
 
 ## Risks
 
@@ -38,5 +37,4 @@ This community groups 2 file(s) rooted at `root` with dominant language py (cohe
 
 ## Sources
 
-- [`app.py`](https://github.com/grisuno/gopher2/blob/b79b10a184c0371856df05d62e45e999fb330af5/app.py)
 - [`install.sh`](https://github.com/grisuno/gopher2/blob/b79b10a184c0371856df05d62e45e999fb330af5/install.sh)
